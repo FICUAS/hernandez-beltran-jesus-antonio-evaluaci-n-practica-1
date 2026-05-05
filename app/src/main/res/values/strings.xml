@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">evaluacionpractica!</string>
+
+    <string name="label_badge_destacado">Destacado</string>
+    <string name="label_event_category">CONGRESO JUVENIL</string>
+    <string name="label_event_title">GENERACION DE FUEGO</string>
+    <string name="label_event_date">jue, 21 may, 5:00</string>
+    <string name="label_event_location">Nahoas 2751</string>
+    <string name="label_event_price">A partir de $5.41</string>
+    <string name="label_button_buy">Comprar</string>
+
+    <string name="desc_image_banner">Banner principal del evento</string>
+    <string name="desc_icon_date">Icono de calendario</string>
+    <string name="desc_icon_location">Icono de ubicación</string>
+</resources>
